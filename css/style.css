@@ -1,0 +1,25 @@
+*{
+    scrollbar-width: none;
+}
+header {
+  .contact{
+    width: 75%;
+    margin: auto;
+    overflow: scroll;
+    .row{
+        .col-md-7{
+            ul{
+                li{
+                    .active{
+                        color: rgb(255, 89, 0);
+                        border-bottom: 2px solid rgb(255, 89, 0);
+                    }
+                    a{
+                        color: gray;
+                    }
+                }
+            }
+        }
+    }
+  }
+}

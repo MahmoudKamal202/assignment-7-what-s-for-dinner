@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>What's For Dinner</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary shadow">
+      <div class="container justify-content-between p-1 pb-3">
+        <div class="d-flex justify-content-start align-items-center">
+          <div
+            class="me-4 p-3 rounded-5"
+            style="background-color: rgb(255, 89, 0)"
+          >
+            <i class="fa-solid fa-utensils fs-3"></i>
+          </div>
+          <div>
+            <h4 class="fw-bolder">What's For Dinner</h4>
+            <p class="m-0">Your daily meal inspiration</p>
+          </div>
+        </div>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav mb-2 mb-lg-0 ms-auto align-items-center">
+            <li class="nav-item">
+              <a class="nav-link" aria-current="page" href="#"
+                ><i class="fa-solid fa-bookmark fs-5"></i
+              ></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#"
+                ><i class="fa-solid fa-clock-rotate-left fs-5"></i>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#"
+                ><i class="fa-solid fa-gear fs-5"></i
+              ></a>
+            </li>
+            <li class="nav-item" style="width: 60px">
+              <a class="nav-link" href="#"
+                ><img
+                  src="avatar-2.jpg"
+                  alt=""
+                  class="rounded-5"
+                  style="width: 100%; border: 1px rgb(255, 98, 0) solid"
+              /></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <header class="bg-warning-subtle vh-100 position-relative">
+      <div
+        class="bg-white rounded-5 position-absolute top-50 start-50 translate-middle contact"
+      >
+        <div class="row">
+          <div class="col-12 col-md-5 overflow-hidden">
+            <img
+              id="image"
+              src="ben-garratt-134774-600x500.jpg"
+              alt=""
+              style="width: 130%"
+              class="rounded-start-5 h-100"
+            />
+          </div>
+          <div class="col-12 col-md-7 pt-3 ps-3 pe-5 overflow-scroll">
+            <span class="bg-info-subtle p-1 rounded-3 me-2" id="easy"
+              >Easy</span
+            >
+            <span class="bg-primary-subtle p-1 rounded-3" id="cuntry"
+              >American</span
+            >
+            <div class="d-flex align-items-center justify-content-between">
+              <div>
+                <h1 class="mt-2" id="title">Beef Tacos</h1>
+                <p class="m-0" id="breef">
+                  Flavorful Mexican tacos with seasoned ground beef
+                </p>
+              </div>
+              <div class="d-flex">
+                <div
+                  style="
+                    color: rgb(255, 98, 0);
+                    background-color: rgba(255, 166, 0, 0.249);
+                  "
+                  class="p-3 rounded-3 ms-2"
+                >
+                  <i class="fa-solid fa-bookmark"></i>
+                </div>
+                <div
+                  style="
+                    color: rgb(255, 102, 0);
+                    background-color: rgba(255, 166, 0, 0.249);
+                  "
+                  class="p-3 rounded-3 ms-2"
+                >
+                  <i class="fa-solid fa-share-nodes"></i>
+                </div>
+              </div>
+            </div>
+            <div class="overflow-scroll">
+              <ul
+                class="nav nav-tabs border-0 gap-4"
+                id="recipeTab"
+                role="tablist"
+              >
+                <li class="nav-item" role="presentation">
+                  <button
+                    class="nav-link active fw-semibold text-danger border-0 border-bottom border-3 border-danger rounded-0 px-1"
+                    id="ingredients-tab"
+                    data-bs-toggle="tab"
+                    data-bs-target="#ingredients"
+                    type="button"
+                    role="tab"
+                    aria-controls="ingredients"
+                    aria-selected="true"
+                  >
+                    <i class="fa-solid fa-list-ul me-1"></i> Ingredients
+                  </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                  <button
+                    class="nav-link text-secondary border-0 px-1"
+                    id="instructions-tab"
+                    data-bs-toggle="tab"
+                    data-bs-target="#instructions"
+                    type="button"
+                    role="tab"
+                    aria-controls="instructions"
+                    aria-selected="false"
+                  >
+                    <i class="fa-solid fa-book-open me-1"></i> Instructions
+                  </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                  <button
+                    class="nav-link text-secondary border-0 px-1"
+                    id="nutrition-tab"
+                    data-bs-toggle="tab"
+                    data-bs-target="#nutrition"
+                    type="button"
+                    role="tab"
+                    aria-controls="nutrition"
+                    aria-selected="false"
+                  >
+                    <i class="fa-solid fa-chart-pie me-1"></i> Nutrition
+                  </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                  <button
+                    class="nav-link text-secondary border-0 px-1"
+                    id="tips-tab"
+                    data-bs-toggle="tab"
+                    data-bs-target="#tips"
+                    type="button"
+                    role="tab"
+                    aria-controls="tips"
+                    aria-selected="false"
+                  >
+                    <i class="fa-solid fa-lightbulb me-1"></i> Chef's Tips
+                  </button>
+                </li>
+              </ul>
+              <div class="tab-content mt-4" id="recipeTabContent">
+                <div
+                  class="tab-pane fade show active"
+                  id="ingredients"
+                  role="tabpanel"
+                  aria-labelledby="ingredients-tab"
+                >
+                  <div class="bg-warning bg-opacity-10 rounded-3 p-4">
+                    <ul class="list-group list-group-flush bg-transparent">
+                      <li id="l1"
+                        class="list-group-item bg-transparent border-0 d-flex align-items-center gap-3 text-secondary"
+                      >
+                        <span
+                          class="badge rounded-circle bg-warning d-flex align-items-center justify-content-center"
+                          style="width: 28px; height: 28px"
+                          >1</span
+                        >
+                        500g ground beef
+                      </li>
+                      <li id="l2"
+                        class="list-group-item bg-transparent border-0 d-flex align-items-center gap-3 text-secondary"
+                      >
+                        <span
+                          class="badge rounded-circle bg-warning d-flex align-items-center justify-content-center"
+                          style="width: 28px; height: 28px"
+                          >2</span
+                        >
+                        8 taco shells
+                      </li>
+                      <li id="l3"
+                        class="list-group-item bg-transparent border-0 d-flex align-items-center gap-3 text-secondary"
+                      >
+                        <span
+                          class="badge rounded-circle bg-warning d-flex align-items-center justify-content-center"
+                          style="width: 28px; height: 28px"
+                          >3</span
+                        >
+                        1 onion, diced
+                      </li>
+                      <li id="l4"
+                        class="list-group-item bg-transparent border-0 d-flex align-items-center gap-3 text-secondary"
+                      >
+                        <span
+                          class="badge rounded-circle bg-warning d-flex align-items-center justify-content-center"
+                          style="width: 28px; height: 28px"
+                          >4</span
+                        >
+                        2 tablespoons taco seasoning
+                      </li>
+                      <li id="l5"
+                        class="list-group-item bg-transparent border-0 d-flex align-items-center gap-3 text-secondary"
+                      >
+                        <span
+                          class="badge rounded-circle bg-warning d-flex align-items-center justify-content-center"
+                          style="width: 28px; height: 28px"
+                          >5</span
+                        >
+                        Shredded lettuce
+                      </li>
+                      <li id="l6"
+                        class="list-group-item bg-transparent border-0 d-flex align-items-center gap-3 text-secondary"
+                      >
+                        <span
+                          class="badge rounded-circle bg-warning d-flex align-items-center justify-content-center"
+                          style="width: 28px; height: 28px"
+                          >6</span
+                        >
+                        Diced tomatoes
+                      </li>
+                      <li id="l7"
+                        class="list-group-item bg-transparent border-0 d-flex align-items-center gap-3 text-secondary"
+                      >
+                        <span
+                          class="badge rounded-circle bg-warning d-flex align-items-center justify-content-center"
+                          style="width: 28px; height: 28px"
+                          >7</span
+                        >
+                        Shredded cheddar cheese
+                      </li>
+                      <li id="l8"
+                        class="list-group-item bg-transparent border-0 d-flex align-items-center gap-3 text-secondary"
+                      >
+                        <span
+                          class="badge rounded-circle bg-warning d-flex align-items-center justify-content-center"
+                          style="width: 28px; height: 28px"
+                          >8</span
+                        >
+                        Sour cream
+                      </li>
+                      <li id="l9"
+                        class="list-group-item bg-transparent border-0 d-flex align-items-center gap-3 text-secondary"
+                      >
+                        <span
+                          class="badge rounded-circle bg-warning d-flex align-items-center justify-content-center"
+                          style="width: 28px; height: 28px"
+                          >9</span
+                        >
+                        Salsa
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+
+                <!-- Instructions -->
+                <div
+                  class="tab-pane fade"
+                  id="instructions"
+                  role="tabpanel"
+                  aria-labelledby="instructions-tab"
+                >
+                  <div class="bg-warning bg-opacity-10 rounded-3 p-4">
+                    <ul class="list-group list-group-flush bg-transparent">
+                      <li
+                        class="list-group-item bg-transparent border-0 d-flex align-items-center gap-3 text-secondary"
+                      >
+                        <span
+                          class="badge rounded-circle bg-warning d-flex align-items-center justify-content-center"
+                          style="width: 28px; height: 28px"
+                          >1</span
+                        >
+                        Cook ground beef with diced onion until browned.
+                      </li>
+                      <li
+                        class="list-group-item bg-transparent border-0 d-flex align-items-center gap-3 text-secondary"
+                      >
+                        <span
+                          class="badge rounded-circle bg-warning d-flex align-items-center justify-content-center"
+                          style="width: 28px; height: 28px"
+                          >2</span
+                        >
+                        Add taco seasoning and simmer for 5 minutes.
+                      </li>
+                      <li
+                        class="list-group-item bg-transparent border-0 d-flex align-items-center gap-3 text-secondary"
+                      >
+                        <span
+                          class="badge rounded-circle bg-warning d-flex align-items-center justify-content-center"
+                          style="width: 28px; height: 28px"
+                          >3</span
+                        >
+                        Warm taco shells in oven.
+                      </li>
+                      <li
+                        class="list-group-item bg-transparent border-0 d-flex align-items-center gap-3 text-secondary"
+                      >
+                        <span
+                          class="badge rounded-circle bg-warning d-flex align-items-center justify-content-center"
+                          style="width: 28px; height: 28px"
+                          >4</span
+                        >
+                        Fill shells and add toppings.
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+
+                <!-- Nutrition -->
+                <div
+                  class="tab-pane fade"
+                  id="nutrition"
+                  role="tabpanel"
+                  aria-labelledby="nutrition-tab"
+                >
+                  <div
+                    class="bg-warning bg-opacity-10 rounded-3 p-4 text-secondary"
+                  >
+                    <p class="mb-1"><b>Calories:</b> 320 per taco</p>
+                    <p class="mb-1"><b>Protein:</b> 18g</p>
+                    <p class="mb-1"><b>Carbs:</b> 22g</p>
+                    <p class="mb-0"><b>Fat:</b> 16g</p>
+                  </div>
+                </div>
+
+                <!-- Chef's Tips -->
+                <div
+                  class="tab-pane fade"
+                  id="tips"
+                  role="tabpanel"
+                  aria-labelledby="tips-tab"
+                >
+                  <div
+                    class="bg-warning bg-opacity-10 rounded-3 p-4 text-secondary"
+                  >
+                    Use fresh lime juice for extra flavor. Don't overfill the
+                    shells so they don't break.
+                  </div>
+                </div>
+              </div>
+            </div>
+            <button
+              onclick=" tryAnother()"
+              style="
+                background-color: rgb(255, 98, 0);
+                color: white;
+                padding: 10px;
+                border: 1px black solid;
+                border-radius: 20px;
+              "
+            >Try Another Recipe
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/index.js"></script>
+  </body>
+</html>
+
+
+
+
